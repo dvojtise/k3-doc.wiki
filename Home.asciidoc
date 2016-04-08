@@ -10,73 +10,35 @@ plantuml::puml/foobar.puml
 test 2
 
 [plantuml, diagram-classes, png]     
-
 ----
-
 class BlockProcessor
-
 class DiagramBlock
-
 class DitaaBlock
-
 class PlantUmlBlock
-
 class Foo
 
-
-
 BlockProcessor <|-- DiagramBlock
-
 DiagramBlock <|-- DitaaBlock
-
 DiagramBlock <|-- PlantUmlBlock
-
 DiagramBlock *- Foo
-
 ----
 
 
 
 .Code block
-
 [source,xtend]
-
 ----
-
 package mypackage
-
-
-
 import fr.inria.triskell.k3.Aspect
-
-
-
 import mypackage.OtherClass
-
-
-
 @Aspect(className=OtherClass)
-
 class OtherClassAspect {
-
     def void display (){
-
          prinln("I am OtherClassAspect")
-
     }
-
 }
-
-
-
 public interface Hello {
-
-
-
     void hello();
-
-
-
 }
 
 ----
