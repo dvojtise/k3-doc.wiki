@@ -1,0 +1,9 @@
+Welcome to the k3-doc wiki in asciidoc
+
+test of plantuml
+
+@startuml
+Foo *- Bar
+@enduml
+plantuml::puml/foobar.puml
+
